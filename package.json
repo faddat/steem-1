@@ -24,7 +24,7 @@
   },
   "homepage": "https://github.com/adcpm/steem#readme",
   "dependencies": {
-    "ws": "^1.1.1"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "browserify": "^13.0.1",
